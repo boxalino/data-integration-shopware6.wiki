@@ -1,6 +1,8 @@
 
 In the Shopware 6 admin, the configurations are in the Settings >> System >> Plugins >> Boxalino Data Integration for Shopware v6 path (or admin#/sw/plugin/settings/BoxalinoDataExporter)
 
+> The configurations must be set **for every Sales Channel individually.**
+
 ### Configurations
    * _Active_ : must be activated on the Sales Channel that use the new DI strategy;  must be disabled for the _Headless_ ones.
    * _Account_ is provided by Boxalino on your account kick-off.
