@@ -8,7 +8,7 @@ In the Shopware 6 admin, the configurations are in the Settings >> System >> Plu
    * _Account_ is provided by Boxalino on your account kick-off.
    * When **"_Use Development Data Index_"** is enabled, the exporter will update the [dev data index](https://github.com/boxalino/exporter-shopware6/wiki/SOLR-data-indexes). 
 > If your setup has the Data Exporter Layer integrated, use same **Account** and **Use Development Data Index** configurations.
-   * _Test mode_, when enabled, will log the content of the export in a <root>/var/log/boxalino-di-<env>.log file
+   * _Test mode_, when enabled, will log the content of the export in a <root>/var/log/boxalino-di-**env**.log file
 
 #### Instant Update
    * _Enable Instant Update_ will allow your setup to make Instant Update requests
