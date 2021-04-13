@@ -1,17 +1,37 @@
+> If your project has the [Data Exporter Layer](https://github.com/boxalino/exporter-shopware6) integrated, please disable.
 
-In the Shopware 6 admin, the configurations are in the Settings >> System >> Plugins >> Boxalino Data Integration for Shopware v6 path (or admin#/sw/plugin/settings/BoxalinoDataExporter)
+In the Shopware 6 admin, the configurations are in the **Settings >> System >> Plugins >> Boxalino Data Integration for Shopware v6** path (or _admin#/sw/plugin/settings/BoxalinoDataIntegration_)
 
-> The configurations must be set **for every Sales Channel individually.**
+> The configurations must be set **for every Sales Channel individually.** Please do not activate the DI processes globally.
 
-### Configurations
+### General Configurations
    * _Active_ : must be activated on the Sales Channel that use the new DI strategy;  must be disabled for the _Headless_ ones.
    * _Account_ is provided by Boxalino on your account kick-off.
    * When **"_Use Development Data Index_"** is enabled, the exporter will update the [dev data index](https://github.com/boxalino/exporter-shopware6/wiki/SOLR-data-indexes). 
-> If your setup has the Data Exporter Layer integrated, use same **Account** and **Use Development Data Index** configurations.
    * _Test mode_, when enabled, will log the content of the export in a <root>/var/log/boxalino-di-**env**.log file
+   * _Data Integration Key_ and _Data Integration Secret_ are your credentials for the given **account and data index mode**
+   * Product, Orders and Customers export the data based on the configured _Data Integration Batch Size_. Please set a reasonable value for your account.
 
-#### Instant Update
-   * _Enable Instant Update_ will allow your setup to make Instant Update requests
-   * _Instant Update Access Key_ and _Instant Update Access Secret_ is provided by Boxalino
-   * _Instant Update Endpoint_ is the public service to which the Instant Update requests are made
+#### Instant Update Configuration
+   * _Allow Instant Product Update_ will control the product real time data sync, if it has been integrated.
+> For product instant update integration - review the wiki page **Integration**
+> Other real-time data updates (order, customers) are not part of the repository. The flags can be used by the clients` integration team for development purposes.
+   * _Enable User Data Integration_ will control the user real time data sync, if it has been integrated.
+   * _Enable Order Data Integration_ will control the order real time data sync, if it has been integrated.
+   * _Instant Update Endpoint_ is the public service to which the Instant Update requests are made. [Please review the public Boxalino documentation](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/394559761/Sync+Request#Request-Definition)
+
+
+#### Full Data Integration Configuration
+   * _Allow Product Data Integration_ will control the full product data sync, if it has been integrated.
+   * _Enable User Data Integration_ will control the full user data sync, if it has been integrated.
+   * _Enable Order Data Integration_ will control the full order data sync, if it has been integrated.
+   * _Full Data Integration Endpoint_ is the public service to which the full data syncs requests are made. [Please review the public Boxalino documentation](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/394559761/Sync+Request#Request-Definition)
+
    
+#### Delta Integration Configuration
+   * _Allow Product Data Integration_ will control the delta product data sync, if it has been integrated.
+   * _Enable User Data Integration_ will control the delta user data sync, if it has been integrated.
+   * _Enable Order Data Integration_ will control the delta order data sync, if it has been integrated.
+   * _Delta Data Integration Endpoint_ is the public service to which the full data syncs requests are made. [Please review the public Boxalino documentation](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/394559761/Sync+Request#Request-Definition)
+
+> Full & Delta data integration processes can be handled with the use of CLI commands. Please review the wiki pages in regards to Integrations.
