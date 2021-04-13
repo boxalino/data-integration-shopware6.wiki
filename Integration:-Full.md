@@ -1,11 +1,8 @@
 ## About
 During a full data synchronization, the whole data index is being rewritten. This will allow for new products, new categories and new facet options to get synchronized in the SOLR index.
 
-During a delta data synchronization, the product properties get updated (stock, visibility, status, etc). This will not add new products to the data index.
-
 ## Integration
-The full & delta data integrations are managed with the use of CLI commands.
-This will facilitate dynamic configuration for your project crons.
+This repository provides a console command for the full data integration modes. This will facilitate dynamic configuration for your project crons.
 
 In order to integrate a ScheduledTask for a delta data sync, please follow the Shopware6 documentation.
 
