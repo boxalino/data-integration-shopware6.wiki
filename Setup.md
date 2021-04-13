@@ -1,0 +1,1 @@
+In order to use the provided repository, it is sufficient to add it to your Shopware6 project.
