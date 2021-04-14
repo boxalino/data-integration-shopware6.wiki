@@ -27,7 +27,7 @@ Shopware Admin >> Settings >> System >> Plugins >> Boxalino Data Integration for
 
 >You can review the integration strategies for data integrations later on in the Integration process.
 
-5. In order to kick off your account,** a full data integration is required. **
+5. In order to kick off your account,**a full data integration is required.**
  * ``php ./bin/console boxalino:di:full:product``
  * ``php ./bin/console boxalino:di:full:order``
 (optional)
