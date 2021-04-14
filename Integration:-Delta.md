@@ -14,8 +14,8 @@ This will facilitate dynamic configuration for your project and will provide the
 ### Scheduled Task
 Per Shopware6 standards, you can use the designed structures to create Scheduled Task.
 The required code structures are:
-1. the _Scheduled Task_ with task name & interval (ex: [DiFullTask for product](https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/ScheduledTask/Product/Task/DiFullTask.php))
-2. the _Scheduled Task handler_ with access to the scheduled task (ex: [FullDataIntegration for product](https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/ScheduledTask/Product/FullDataIntegration.php))
+1. the _Scheduled Task_ with task name & interval (ex: [DiDeltaTask for product](https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/ScheduledTask/Product/Task/DiDeltaTask.php))
+2. the _Scheduled Task handler_ with access to the scheduled task (ex: [DeltaDataIntegration for product](https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/ScheduledTask/Product/DeltaDataIntegration.php))
 
 A sample is available in the _Integration Layer_ for product:
 https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/Resources/config/services/di/product-task.xml
