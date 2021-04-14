@@ -13,7 +13,9 @@ Shopware Admin >> Settings >> System >> Plugins >> Boxalino Data Integration for
 > Follow the instructions provided in the [Configurations wiki page](https://github.com/boxalino/data-integration-shopware6/wiki/Configurations)
 
 #### 4. Integrate the services
-4.1. Declare the documents **IntegrationHandler Interfaces**. The default definitions and activated properties are part of the _integration layer_ and can be imported as are: 
+4.1. Declare the documents **IntegrationHandler Interfaces**. 
+
+The default definitions and activated properties are part of the _integration layer_ and can be imported as are: 
  * [doc_product handler](https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/Resources/config/services/di/product.xml)
  * [doc_order handler](https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/Resources/config/services/di/order.xml)
  * [doc_user handler](https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/Resources/config/services/di/user.xml)
@@ -21,7 +23,9 @@ Shopware Admin >> Settings >> System >> Plugins >> Boxalino Data Integration for
  * [doc_attribute handler](https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/Resources/config/services/di/attribute.xml)
  * [doc_attribute_value handler](https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/Resources/config/services/di/attribute_value.xml)
 
-4.2 Add the **console commands, task schedulers or subscribers(for instant)**. The default definitions and activated properties are part of the _integration layer_ and can be imported as are. **These are required for an initial kick-off: **
+4.2 Add the **console commands, task schedulers or subscribers(for instant)**. The default definitions and activated properties are part of the _integration layer_ and can be imported as are. 
+
+**These are required for an initial kick-off:**
  * [product console commands](https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/Resources/config/services/di/product-console.xml)
  * [order console commands](https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/Resources/config/services/di/order-console.xml)
 
