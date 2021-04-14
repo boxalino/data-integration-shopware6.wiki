@@ -14,7 +14,7 @@ The required code structures are:
 A sample is available in the _Integration Layer_ for product:
 https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/Resources/config/services/di/product-task.xml
 
-### Console Commands
+### Console Command
 
 The repository allows to trigger the DI process via a command line.
 This is helpful when the project relies on server crons.
