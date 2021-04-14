@@ -8,8 +8,8 @@ During a delta data synchronization, the product properties get updated (stock, 
 
 
 ## Integration
-This repository will provide a CLI command. This will facilitate dynamic configuration for your project crons.
-In order to integrate a ScheduledTask for a delta data sync, please follow the Shopware6 documentation.
+This repository will provide the elements used for creating scheduled task and console commands.
+This will facilitate dynamic configuration for your project and will provide the recommended plug-and-play flow.
 
 ### Scheduled Task
 Per Shopware6 standards, you can use the designed structures to create Scheduled Task.
@@ -19,6 +19,8 @@ The required code structures are:
 
 A sample is available in the _Integration Layer_ for product:
 https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/Resources/config/services/di/product-task.xml
+
+>More information on how ScheduledTask work, please consult with the [Shopware6 documentation](https://docs.shopware.com/en/shopware-6-en/tutorials-and-faq/creating-scheduled-tasks).
 
 ### Console Command
 
