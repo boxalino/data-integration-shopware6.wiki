@@ -17,18 +17,16 @@ In order to use the provided repository, it is sufficient to add it to your Shop
 4. Activate the plugin per Shopware use
  * ``php ./bin/console plugin:refresh``
  * ``php ./bin/console plugin:install --activate --clearCache BoxalinoDataIntegration``
-  
-5. Setup the [prerequisites](https://github.com/boxalino/data-integration-shopware6/wiki) described in the wiki.
 
-6. Log in your Shopware admin and configure the plugin with the configurations provided for your setup
+5. Log in your Shopware admin and configure the plugin with the configurations provided for your setup
 Shopware Admin >> Settings >> System >> Plugins >> Boxalino Data Integration for Shopware v6
 
-7. In order to kick off your account, a full export is required. 
+6. In order to kick off your account, a full export is required. 
 For this, please set configuration per Sales Channel and disable the plugin where it is not in use. **The Headless channel must have the plugin disabled.**
 In order to execute the data integration, follow [the data integration steps](https://github.com/boxalino/exporter-shopware6/wiki/Full-data-sync).
 ``./bin/console boxalino:di:<mode>:<type>``
 
-8*. If the plugin configurations are not displayed, they can be accessed via direct link:
+7*. If the plugin configurations are not displayed, they can be accessed via direct link:
 ``admin#/sw/plugin/settings/BoxalinoDataIntegration``
 
 The exporter will log it's process in a dedicated log _./var/log/boxalino-di-**type**-**env**.log_ 
