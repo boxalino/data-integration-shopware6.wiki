@@ -5,12 +5,12 @@ In order to use the provided repository, it is sufficient to add it to your Shop
 
 * ``composer require boxalino/data-integration-shopware6``
 
-###### 2. Activate the plugin per Shopware use
+##### 2. Activate the plugin per Shopware use
 
  * ``php ./bin/console plugin:refresh``
  * ``php ./bin/console plugin:install --activate --clearCache BoxalinoDataIntegration``
 
-######3. Plugin Configuration
+##### 3. Plugin Configuration
 Log in your Shopware admin and configure the plugin with the configurations provided for your setup
 Shopware Admin >> Settings >> System >> Plugins >> Boxalino Data Integration for Shopware v6
 
