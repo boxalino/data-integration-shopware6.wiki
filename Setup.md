@@ -15,8 +15,8 @@ In order to use the provided repository, it is sufficient to add it to your Shop
  * [doc_attribute_value handler](https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/Resources/config/services/di/attribute_value.xml)
 
 4. Activate the plugin per Shopware use
-``./bin/console plugin:refresh``
-``./bin/console plugin:install --activate --clearCache BoxalinoDataIntegration``
+ * ``php ./bin/console plugin:refresh``
+ * ``php ./bin/console plugin:install --activate --clearCache BoxalinoDataIntegration``
   
 5. Setup the [prerequisites](https://github.com/boxalino/data-integration-shopware6/wiki) described in the wiki.
 
