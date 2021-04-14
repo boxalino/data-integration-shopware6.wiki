@@ -1,5 +1,13 @@
 In order to use the provided repository, it is sufficient to add it to your Shopware6 project.
 
+> The use of the Data Integration Layer requires to follow the samples&guidelines for starting with tag 3.0.0 of the Integration Layer Guidelines https://github.com/boxalino/rtux-integration-shopware/tree/3.0.0
+
+## Difference between Data Integration and Data Exporter Layer
+The data integration layer will transform your e-shop data in the [Boxalino Data Structures](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/252280881/Data+Structure). 
+> Read more about the new structure on the public documentation https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/252149803/Data+Integration
+
+In the Data Exporter Layer, the exported product attributes had a prefix of **"products_"**. This prefix is no longer applied for the new Data Integration (DI) strategy.
+
 ## Setup
 ##### 1. Add the plugin to your project via composer
 
