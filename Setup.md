@@ -6,7 +6,9 @@ In order to use the provided repository, it is sufficient to add it to your Shop
 The data integration layer will transform your e-shop data in the [Boxalino Data Structures](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/252280881/Data+Structure). 
 > Read more about the new structure on the public documentation https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/252149803/Data+Integration
 
-In the Data Exporter Layer, the exported product attributes had a prefix of **"products_"**. This prefix is no longer applied for the new Data Integration (DI) strategy.
+In the Data Exporter Layer, the exported product attributes had a prefix of **"products_"**. 
+This prefix is no longer applied for the new Data Integration (DI) strategy.
+Due to this, the Integration Layer Guidelines require to be updated if you are switching from a Data Exporter Layer to a Data Integration Layer as your data synchronization strategy.
 
 ## Setup
 ##### 1. Add the plugin to your project via composer
