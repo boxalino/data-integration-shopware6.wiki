@@ -12,7 +12,7 @@ In order to use the provided repository, it is sufficient to add it to your Shop
 Shopware Admin >> Settings >> System >> Plugins >> Boxalino Data Integration for Shopware v6
 > Follow the instructions provided in the [Configurations wiki page](https://github.com/boxalino/data-integration-shopware6/wiki/Configurations)
 
-## 4. Integrate the services
+#### 4. Integrate the services
 4.1. Declare the documents **IntegrationHandler Interfaces**. The default definitions and activated properties are part of the _integration layer_ and can be imported as are: 
  * [doc_product handler](https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/Resources/config/services/di/product.xml)
  * [doc_order handler](https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/Resources/config/services/di/order.xml)
