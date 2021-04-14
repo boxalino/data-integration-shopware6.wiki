@@ -1,6 +1,7 @@
 In order to use the provided repository, it is sufficient to add it to your Shopware6 project.
 
-> The use of the Data Integration Layer requires to follow the samples&guidelines for starting with tag 3.0.0 of the Integration Layer Guidelines https://github.com/boxalino/rtux-integration-shopware/tree/3.0.0
+> The use of the Data Integration Layer requires to use the samples&guidelines following **tag 3.0.0** of the Integration Layer Guidelines https://github.com/boxalino/rtux-integration-shopware/tree/3.0.0. This will, respectively, update the Framework Layer (rtux-shopware) to version 3.0.0
+
 
 ## Difference between Data Integration and Data Exporter Layer
 The data integration layer will transform your e-shop data in the [Boxalino Data Structures](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/252280881/Data+Structure). 
