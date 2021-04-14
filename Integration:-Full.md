@@ -11,9 +11,9 @@ In order to integrate a ScheduledTask for a delta data sync, please follow the S
 The repository allows to trigger the DI process via a command line.
 This is helpful when the project relies on server crons.
 
-`` php bin/console boxalino:di:full:order ``
-`` php bin/console boxalino:di:full:product ``
-`` php bin/console boxalino:di:full:user ``
+* `` php bin/console boxalino:di:full:order ``
+* `` php bin/console boxalino:di:full:product ``
+* `` php bin/console boxalino:di:full:user ``
 
 Optionally, you can configure different run-times for different accounts on your e-shop:
 
