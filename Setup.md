@@ -57,4 +57,6 @@ In order to kick off your account,**a full data integration is required.**
 The exporter will log it's process in a dedicated log _./var/log/boxalino-di-**type**-**env**.log_ 
 
 ##### 6. Review integration options
-Check more integration features in our guidelines suggestions https://github.com/boxalino/rtux-integration-shopware OR in [the package wiki](https://github.com/boxalino/data-integration-shopware6/wiki)
+Check more integration features:
+ * in our guidelines suggestions https://github.com/boxalino/rtux-integration-shopware/wiki/DI:-Data-Integration 
+ * in the Data Integration wiki for [Full](https://github.com/boxalino/data-integration-shopware6/wiki/Integration:-Full), [Delta](https://github.com/boxalino/data-integration-shopware6/wiki/Integration:-Delta) or [Instant](https://github.com/boxalino/data-integration-shopware6/wiki/Integration:-Instant-Update)
