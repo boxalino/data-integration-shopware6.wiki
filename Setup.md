@@ -9,7 +9,7 @@ The data integration layer will transform your e-shop data in the [Boxalino Data
 In the Data Exporter Layer, the exported product attributes had a prefix of **"products_"**. 
 This prefix is no longer applied for the new Data Integration (DI) strategy.
 
-_Due to this, the Integration Layer Guidelines require to be updated if you are switching from a Data Exporter Layer to a Data Integration Layer as your data synchronization strategy._
+_Due to this, the Integration Layer Guidelines require to be updated if you are changing your data synchronization strategy from the Data Exporter Layer to the Data Integration Layer._
 
 ## Setup
 ##### 1. Add the plugin to your project via composer
