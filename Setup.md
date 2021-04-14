@@ -30,10 +30,11 @@ Shopware Admin >> Settings >> System >> Plugins >> Boxalino Data Integration for
 ##### 4. Integrate the services
 4.1. Declare the documents **IntegrationHandler Interfaces**. 
 
+_Over time, there will be provided multiple document handlers (vouchers, reviews, blogs, etc). The list bellow is the minimum requirement for an initial kick-off_
+
 The default definitions and activated properties are part of the _integration layer_ and can be imported as are: 
  * [doc_product handler](https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/Resources/config/services/di/product.xml)
  * [doc_order handler](https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/Resources/config/services/di/order.xml)
- * [doc_user handler](https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/Resources/config/services/di/user.xml)
  * [doc_language handler](https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/Resources/config/services/di/language.xml)
  * [doc_attribute handler](https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/Resources/config/services/di/attribute.xml)
  * [doc_attribute_value handler](https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/Resources/config/services/di/attribute_value.xml)
