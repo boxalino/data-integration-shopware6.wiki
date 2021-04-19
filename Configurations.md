@@ -10,7 +10,8 @@ In the Shopware 6 admin, the configurations are in the **Settings >> System >> P
    * When **"_Use Development Data Index_"** is enabled, the exporter will update the [dev data index](https://github.com/boxalino/exporter-shopware6/wiki/SOLR-data-indexes). 
    * _Test mode_, when enabled, will log the content of the export in a <root>/var/log/boxalino-di-**env**.log file
    * _Data Integration Key_ and _Data Integration Secret_ are your credentials for the given **account and data index mode**
-   * Product, Orders and Customers export the data based on the configured _Data Integration Batch Size_. Please set a reasonable value for your account.
+   * Product, Orders and Customers export the data based on the configured _Data Integration Batch Size_. The purpose is to minimize the load on your server (so content will get exported in batches of the configured size). Set a higher value (100000) if you do not need the batch export.
+
 
 #### Instant Update Configuration
    * _Allow Instant Product Update_ will control the product real time data sync, if it has been integrated.
