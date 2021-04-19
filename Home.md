@@ -17,5 +17,5 @@ Per already familiar Boxalino integration strategy, the integration is client-dr
 ## Prerequisites
 1. Disable and remove the Data Exporter layer.
 >The migration from the **Data Exporter Layer** ([exporter-shopware6](https://github.com/boxalino/exporter-shopware6)) must be done all-at-once, at least for the **delta** and **full** integrations.
-2. Follow the [setup guidelines]()
+2. Follow the [setup guidelines](https://github.com/boxalino/data-integration-shopware6/wiki/Setup)
 
