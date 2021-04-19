@@ -51,9 +51,8 @@ The default definitions and activated properties are part of the _integration la
 ##### 5. Export your store data
 In order to kick off your account,**a full data integration is required.**
  * ``php ./bin/console boxalino:di:full:product``
- * ``php ./bin/console boxalino:di:full:order``
-(optional)
- * ``php ./bin/console boxalino:di:full:user``
+ * ``php ./bin/console boxalino:di:full:order`` (optional)
+ * ``php ./bin/console boxalino:di:full:user`` (optional)
 
 The exporter will log it's process in a dedicated log _./var/log/boxalino-di-**type**-**env**.log_ 
 
