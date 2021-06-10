@@ -8,6 +8,10 @@ For a full Real Time User Experience (RTUX) project, the following dependencies 
 
 In order to have a Shopware6 Boxalino deployment, a full data synchronization is required in order to create the data index for the configured account.
 
+### About the Data Integration Strategies
+To get familiar with integration options, please review the Confluence documentation 
+https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/690585601/Integration+Strategies
+
 #### About the Data Integration Data Structure
 The proposed Data Integration strategy will follow the required schemas documented in the public documentation: https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/252280881/Data+Structure
 
