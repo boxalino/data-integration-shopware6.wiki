@@ -34,3 +34,5 @@ This is helpful when the project relies on server crons.
 Optionally, you can configure different run-times for different accounts on your e-shop:
 
 `` php bin/console boxalino:di:delta:product <account-name> ``
+
+### Review available Integration Strategies https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/690585601/Integration+Strategies#DELTA-DATA-INTEGRATION
