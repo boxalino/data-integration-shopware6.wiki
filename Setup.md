@@ -21,6 +21,7 @@ _Due to this, the Integration Layer Guidelines require to be updated if you are 
 
  * ``php ./bin/console plugin:refresh``
  * ``php ./bin/console plugin:install --activate --clearCache BoxalinoDataIntegration``
+ * ``php ./bin/console database:migrate BoxalinoDataIntegration --all``
 
 ##### 3. Plugin Configuration
 Log in your Shopware admin and configure the plugin with the configurations provided for your setup
