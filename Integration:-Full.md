@@ -1,5 +1,6 @@
 ## About
-During a full data synchronization, the whole data index is being rewritten. This will allow for new products, new categories and new facet options to get synchronized in the SOLR index.
+
+https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/690585601/Integration+Strategies#FULL-DATA-INTEGRATION
 
 ## Integration
 This repository will provide the elements used for creating scheduled task and console commands.
