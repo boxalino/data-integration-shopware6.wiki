@@ -7,3 +7,5 @@ This is decided based on the active configuration for the Sales Channel **(Use d
 ### A few restrictions apply:
 
 * the production data index has priority over the development data index. This means that the exporter must be configured at different times if both indexes are active on the account.
+
+### Review available integration strategies https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/690585601/Integration+Strategies
