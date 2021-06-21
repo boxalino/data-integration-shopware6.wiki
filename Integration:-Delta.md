@@ -1,5 +1,6 @@
 ## About
-During a delta data synchronization, the product properties get updated (stock, visibility, status, etc). This will not add new products to the data index.
+
+https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/690585601/Integration+Strategies#DELTA-DATA-INTEGRATION
 
 ### Requirements
 1. The delta data sync must not run while a full data sync is being processed. This means:
@@ -34,5 +35,3 @@ This is helpful when the project relies on server crons.
 Optionally, you can configure different run-times for different accounts on your e-shop:
 
 `` php bin/console boxalino:di:delta:product <account-name> ``
-
-### Review available Integration Strategies https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/690585601/Integration+Strategies#DELTA-DATA-INTEGRATION
