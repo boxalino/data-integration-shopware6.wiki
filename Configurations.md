@@ -9,18 +9,8 @@ In the Shopware 6 admin, the configurations are in the **Settings >> System >> P
    * _Account_ is provided by Boxalino on your account kick-off.
    * When **"_Use Development Data Index_"** is enabled, the exporter will update the [dev data index](https://github.com/boxalino/exporter-shopware6/wiki/SOLR-data-indexes). 
    * _Test mode_, when enabled, will log the content of the export in a <root>/var/log/boxalino-di-**env**.log file
-   * _Data Integration Key_ and _Data Integration Secret_ are your credentials for the given **account and data index mode**
+   * _Data Integration Key_ and _Data Integration Secret_ are the [ADMIN role credentials](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/713785345/API+Credentials) for the given **account and data index mode** 
    * Product, Orders and Customers export the data based on the configured _Data Integration Batch Size_. The purpose is to minimize the load on your server (so content will get exported in batches of the configured size). Set a higher value (100000) if you do not need the batch export.
-
-
-#### Instant Update Configuration
-   * _Allow Instant Product Update_ will control the product real time data sync, if it has been integrated.
-> For product instant update integration - review the wiki page **Integration**
-> Other real-time data updates (order, customers) are not part of the repository. The flags can be used by the clients` integration team for development purposes.
-   * _Enable User Data Integration_ will control the user real time data sync, if it has been integrated.
-   * _Enable Order Data Integration_ will control the order real time data sync, if it has been integrated.
-   * _Instant Update Endpoint_ is the public service to which the Instant Update requests are made. [Please review the public Boxalino documentation](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/394559761/Sync+Request#Request-Definition)
-
 
 #### Full Data Integration Configuration
    * _Allow Product Data Integration_ will control the full product data sync, if it has been integrated.
@@ -36,3 +26,13 @@ In the Shopware 6 admin, the configurations are in the **Settings >> System >> P
    * _Delta Data Integration Endpoint_ is the public service to which the full data syncs requests are made. [Please review the public Boxalino documentation](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/394559761/Sync+Request#Request-Definition)
 
 > Full & Delta data integration processes can be handled with the use of CLI commands. Please review the wiki pages in regards to Integrations.
+
+
+#### Instant Update Configuration
+   * _Allow Instant Product Update_ will control the product real time data sync, if it has been integrated.
+> For product instant update integration - review the wiki page **Integration**
+> Other real-time data updates (order, customers) are not part of the repository. The flags can be used by the clients` integration team for development purposes.
+   * _Enable User Data Integration_ will control the user real time data sync, if it has been integrated.
+   * _Enable Order Data Integration_ will control the order real time data sync, if it has been integrated.
+   * _Instant Update Endpoint_ is the public service to which the Instant Update requests are made. [Please review the public Boxalino documentation](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/394559761/Sync+Request#Request-Definition)
+
