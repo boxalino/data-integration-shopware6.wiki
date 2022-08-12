@@ -16,13 +16,14 @@ In the Shopware 6 admin, the configurations are in the **Settings >> System >> P
    * _Allow Product Data Integration_ will control the full product data sync, if it has been integrated.
    * _Enable User Data Integration_ will control the full user data sync, if it has been integrated.
    * _Enable Order Data Integration_ will control the full order data sync, if it has been integrated.
+   * _Threshold_ is to be configured by the integrator. Purpose: after a full export is received, the export will update your data index if there are at least the amount of declared items per your threshold configuration.
    * _Full Data Integration Endpoint_ is the public service to which the full data syncs requests are made. [Please review the public Boxalino documentation](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/394559761/Sync+Request#Request-Definition)
 
-   
 #### Delta Integration Configuration
    * _Allow Product Data Integration_ will control the delta product data sync, if it has been integrated.
    * _Enable User Data Integration_ will control the delta user data sync, if it has been integrated.
    * _Enable Order Data Integration_ will control the delta order data sync, if it has been integrated.
+   * _Outsource_ will load the doc_attribute & doc_attribute_value from the latest available FULL. Purpose is to make the delta faster by only exporting product information and not the attribute data.
    * _Delta Data Integration Endpoint_ is the public service to which the full data syncs requests are made. [Please review the public Boxalino documentation](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/394559761/Sync+Request#Request-Definition)
 
 > Full & Delta data integration processes can be handled with the use of CLI commands. Please review the wiki pages in regards to Integrations.
