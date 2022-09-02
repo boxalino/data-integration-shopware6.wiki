@@ -38,7 +38,7 @@ In the Shopware 6 admin, the configurations are in the **Settings >> System >> P
    * _Instant Update Endpoint_ is the public service to which the Instant Update requests are made. [Please review the public Boxalino documentation](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/394559761/Sync+Request#Request-Definition)
 
 #### Scheduler Configuration
-**Available as of tag 3.4.2**
+_Available as of **tag 3.4.2**_
 > Scheduler was introduced in order to restrict the hourly run of the Shopware6 ScheduledTask element. It will allow configuration for the time range when it is allowed to run the delta/instant syncs. The local hour, based of the PHP configurations of the server, is compared to the configured start / end hour. It is possible to declare ranges like from 4 - 23 or from 8 - 3)
 
  * _Enable Scheduler_ will enable the control of DI exports.
