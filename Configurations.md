@@ -37,3 +37,10 @@ In the Shopware 6 admin, the configurations are in the **Settings >> System >> P
    * _Enable Order Data Integration_ will control the order real time data sync, if it has been integrated.
    * _Instant Update Endpoint_ is the public service to which the Instant Update requests are made. [Please review the public Boxalino documentation](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/394559761/Sync+Request#Request-Definition)
 
+#### Scheduler Configuration
+> Scheduler was introduced in order to restrict the hourly run of the Shopware6 ScheduledTask element. It will allow configuration for the time range when running the delta/instant will be allowed. The current hour, based of the PHP configurations of the server, is compared to start / end hour.
+
+ * _Enable Scheduler_ will enable the control of DI exports.
+ * _Daily Start Hour_ is used to clare the beginning of delta/instant exports (ex: from 2 or from 10)
+ * _Daily End Hour_ is used to declare the end of the cycle (ex: 23 or 4)
+
